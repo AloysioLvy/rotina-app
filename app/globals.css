@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap");
+
+:root {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-dm-mono: "DM Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d0f14;
+  color: #e8ecf4;
+  font-family: var(--font-dm-sans);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .font-bebas { font-family: var(--font-bebas); }
+  .font-dm { font-family: var(--font-dm-sans); }
+  .font-mono-dm { font-family: var(--font-dm-mono); }
+}
